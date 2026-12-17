@@ -1,0 +1,14 @@
+{
+  "name": "wifi-router-confesses",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "One deadpan line: the router finally confesses why it dies at the movie's climax every night.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node main.ts"
+  }
+}
